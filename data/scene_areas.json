@@ -1,0 +1,385 @@
+{
+ "schema": "pragmata.scene_areas/1",
+ "sectors": {
+  "st12": {
+   "name": "Intro (Data Center)"
+  },
+  "st13": {
+   "name": "Intro (Data Center)"
+  },
+  "st14": {
+   "name": "Solar Power Plant"
+  },
+  "st20": {
+   "name": "Mass Production Array"
+  },
+  "st30": {
+   "name": "Terra Dome"
+  },
+  "st40": {
+   "name": "Lunum Mines"
+  },
+  "st50": {
+   "name": "Experimental Pragmatics"
+  },
+  "st60": {
+   "name": "Central Port"
+  },
+  "st72": {
+   "name": "Hidden Chamber"
+  },
+  "st80": {
+   "name": "Training Simulator"
+  }
+ },
+ "scenes": {
+  "st12_110": {
+   "area": "Intro (Data Center)"
+  },
+  "st13_100": {
+   "area": "Intro (Data Center)"
+  },
+  "st14_100": {
+   "area": "Generator Entrance"
+  },
+  "st14_102": {
+   "area": "Generator Entrance"
+  },
+  "st14_103": {
+   "area": "Power Distribution Center"
+  },
+  "st14_104": {
+   "area": "The Concourse"
+  },
+  "st14_105": {
+   "area": "Power Distribution Center"
+  },
+  "st14_106": {
+   "area": "The Concourse"
+  },
+  "st14_109": {
+   "area": "The Concourse"
+  },
+  "st14_110": {
+   "area": "The Concourse"
+  },
+  "st20_100": {
+   "area": "Test Site Entrance"
+  },
+  "st20_101": {
+   "area": "Test Site Entrance"
+  },
+  "st20_102": {
+   "area": "Test Site Entrance"
+  },
+  "st20_105": {
+   "area": "Test Site Entrance"
+  },
+  "st20_106": {
+   "area": "Test Site Entrance"
+  },
+  "st20_200": {
+   "area": "Shopping District"
+  },
+  "st20_202": {
+   "area": "Shopping District"
+  },
+  "st20_203": {
+   "area": "Shopping District"
+  },
+  "st20_204": {
+   "area": "Shopping District"
+  },
+  "st20_300": {
+   "area": "Lim Recycling Facility"
+  },
+  "st20_301": {
+   "area": "Lim Recycling Facility"
+  },
+  "st20_302": {
+   "area": "Lim Recycling Facility"
+  },
+  "st20_303": {
+   "area": "Lim Recycling Facility"
+  },
+  "st20_304": {
+   "area": "Lim Recycling Facility"
+  },
+  "st20_400": {
+   "area": "Side Alley"
+  },
+  "st20_401": {
+   "area": "Side Alley"
+  },
+  "st20_402": {
+   "area": "Business District"
+  },
+  "st20_403": {
+   "area": "Business District"
+  },
+  "st20_404": {
+   "area": "Business District"
+  },
+  "st20_405": {
+   "area": "Business District"
+  },
+  "st20_600": {
+   "area": "Comms Tower"
+  },
+  "st30_101": {
+   "area": "Terra Dome Entrance"
+  },
+  "st30_200": {
+   "area": "Terra Dome Entrance"
+  },
+  "st30_201": {
+   "area": "Terra Dome Entrance"
+  },
+  "st30_203": {
+   "area": "Eco Modeling Lab"
+  },
+  "st30_205": {
+   "area": "Terra Dome Entrance"
+  },
+  "st30_300": {
+   "area": "Eco Modeling Lab"
+  },
+  "st30_302": {
+   "area": "Eco Modeling Lab"
+  },
+  "st30_303": {
+   "area": "Eco Modeling Lab"
+  },
+  "st30_305": {
+   "area": "Eco Modeling Lab"
+  },
+  "st30_306": {
+   "area": "Eco Modeling Lab"
+  },
+  "st30_500": {
+   "area": "Soil Research"
+  },
+  "st30_501": {
+   "area": "Soil Research"
+  },
+  "st30_502": {
+   "area": "Terrarium"
+  },
+  "st30_504": {
+   "area": "Soil Research"
+  },
+  "st30_600": {
+   "area": "Terra Dome Entrance"
+  },
+  "st30_700": {
+   "area": "Terrarium"
+  },
+  "st40_101": {
+   "area": "Mine Entrance"
+  },
+  "st40_200": {
+   "area": "Mine Entrance"
+  },
+  "st40_201": {
+   "area": "Crane Operation Yard"
+  },
+  "st40_202": {
+   "area": "Crane Operation Yard"
+  },
+  "st40_205": {
+   "area": "Mine Entrance"
+  },
+  "st40_206": {
+   "area": "Crane Operation Yard"
+  },
+  "st40_208": {
+   "area": "Mine Entrance"
+  },
+  "st40_300": {
+   "area": "Warehouse"
+  },
+  "st40_301": {
+   "area": "Warehouse"
+  },
+  "st40_302": {
+   "area": "Warehouse"
+  },
+  "st40_304": {
+   "area": "Warehouse"
+  },
+  "st40_400": {
+   "area": "Main Excavation Site"
+  },
+  "st40_401": {
+   "area": "Main Excavation Site"
+  },
+  "st40_402": {
+   "area": "Main Excavation Site"
+  },
+  "st40_403": {
+   "area": "Main Excavation Site"
+  },
+  "st40_404": {
+   "area": "Main Excavation Site"
+  },
+  "st40_405": {
+   "area": "Nexus Tower"
+  },
+  "st40_500": {
+   "area": "Nexus Tower"
+  },
+  "st40_501": {
+   "area": "Nexus Tower"
+  },
+  "st40_502": {
+   "area": "Nexus Tower"
+  },
+  "st40_602": {
+   "area": "Nexus Tower"
+  },
+  "st50_400": {
+   "area": "Experimental Pragmatics"
+  },
+  "st50_502": {
+   "area": "Experimental Pragmatics"
+  },
+  "st50_505": {
+   "area": "Experimental Pragmatics"
+  },
+  "st60_108": {
+   "area": "Port Entrance"
+  },
+  "st60_201": {
+   "area": "Port Entrance"
+  },
+  "st60_205": {
+   "area": "Port Entrance"
+  },
+  "st60_206": {
+   "area": "Port Entrance"
+  },
+  "st60_300": {
+   "area": "Research Sector"
+  },
+  "st60_301": {
+   "area": "Research Sector"
+  },
+  "st60_302": {
+   "area": "Research Sector"
+  },
+  "st60_401": {
+   "area": "Regolith Lab"
+  },
+  "st60_402": {
+   "area": "Regolith Lab"
+  },
+  "st60_403": {
+   "area": "Regolith Lab"
+  },
+  "st60_404": {
+   "area": "Regolith Lab"
+  },
+  "st60_407": {
+   "area": "Regolith Lab"
+  },
+  "st60_500": {
+   "area": "Lunafilament Lab"
+  },
+  "st60_503": {
+   "area": "Lunafilament Lab"
+  },
+  "st60_504": {
+   "area": "Lunafilament Lab"
+  },
+  "st60_505": {
+   "area": "Lunafilament Lab"
+  },
+  "st60_510": {
+   "area": "Lunafilament Lab"
+  },
+  "st60_511": {
+   "area": "Lunafilament Lab"
+  },
+  "st60_600": {
+   "area": "Orbital Elevator"
+  },
+  "st60_700": {
+   "area": "Orbital Elevator"
+  },
+  "st60_701": {
+   "area": "Orbital Elevator"
+  },
+  "st72_100": {
+   "area": "Hidden Chamber"
+  },
+  "st80_004": {
+   "area": "Training Simulator"
+  },
+  "st80_005": {
+   "area": "Training Simulator"
+  },
+  "st80_008": {
+   "area": "Training Simulator"
+  },
+  "st80_009": {
+   "area": "Training Simulator"
+  },
+  "st80_012": {
+   "area": "Training Simulator"
+  },
+  "st80_014": {
+   "area": "Training Simulator"
+  },
+  "st80_017": {
+   "area": "Training Simulator"
+  },
+  "st80_019": {
+   "area": "Training Simulator"
+  },
+  "st80_022": {
+   "area": "Training Simulator"
+  },
+  "st80_025": {
+   "area": "Training Simulator"
+  },
+  "st80_027": {
+   "area": "Training Simulator"
+  },
+  "st80_028": {
+   "area": "Training Simulator"
+  },
+  "st80_030": {
+   "area": "Training Simulator"
+  },
+  "st80_031": {
+   "area": "Training Simulator"
+  },
+  "st80_032": {
+   "area": "Training Simulator"
+  },
+  "st80_033": {
+   "area": "Training Simulator"
+  },
+  "st80_034": {
+   "area": "Training Simulator"
+  },
+  "st80_035": {
+   "area": "Training Simulator"
+  },
+  "st80_036": {
+   "area": "Training Simulator"
+  },
+  "st80_037": {
+   "area": "Training Simulator"
+  },
+  "st80_038": {
+   "area": "Training Simulator"
+  },
+  "st80_039": {
+   "area": "Training Simulator"
+  },
+  "st80_040": {
+   "area": "Training Simulator"
+  }
+ }
+}

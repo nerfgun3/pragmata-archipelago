@@ -1,0 +1,12 @@
+{
+  "catalog_file": "catalog.json",
+  "catalog_schema": "pragmata.catalog/3",
+  "catalog_sha256": "de785360534c61f8228f463c190567259b47325565cda4dde417e6c37500fd1c",
+  "catalog_size_bytes": 1209751,
+  "counts": {
+    "items": 144,
+    "locations": 1394
+  },
+  "schema": "pragmata.world-catalog-manifest/1",
+  "source": "catalog.json"
+}

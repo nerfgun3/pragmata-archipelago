@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pragmata Archipelago</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="banners" aria-live="polite"></div>
+<div id="player" class="player">
+<div class="win" id="win" data-bg="plain">
+  <div class="bg" aria-hidden="true"><img id="bg-img" alt=""></div>
+
+  <header class="top">
+    <img class="app-icon" src="icon.svg" alt="" width="28" height="28">
+    <h1>Pragmata Archipelago</h1>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <button type="button" role="tab" id="ptab-play" aria-selected="true" aria-controls="ppanel-play" tabindex="0">Play</button>
+      <button type="button" role="tab" id="ptab-tracker" aria-selected="false" aria-controls="ppanel-tracker" tabindex="-1">Tracker</button>
+      <button type="button" role="tab" id="ptab-options" aria-selected="false" aria-controls="ppanel-options" tabindex="-1">Options</button>
+    </div>
+    <a class="guide" id="guide-link" href="#guide">Guide</a>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="ppanel-play" role="tabpanel" aria-labelledby="ptab-play">
+      <div class="col">
+        <form id="session-form" autocomplete="off">
+          <fieldset id="pl-fields">
+            <legend class="sr">Room details</legend>
+            <div class="field">
+              <label for="pl-address">Room address</label>
+              <input id="pl-address" class="mono" type="text" placeholder="archipelago.gg:38281 or an archipelago:// link" spellcheck="false">
+            </div>
+            <div class="field">
+              <label for="pl-slot">Slot name</label>
+              <input id="pl-slot" class="mono" type="text" maxlength="16" spellcheck="false">
+            </div>
+            <div class="field">
+              <label for="pl-password">Password <span class="opt-tag">optional</span></label>
+              <input id="pl-password" type="password" autocomplete="new-password" aria-describedby="pl-pw-hint">
+              <p class="hint" id="pl-pw-hint">Only if the room has one; never stored.</p>
+            </div>
+          </fieldset>
+          <button class="primary" id="pl-play" type="button">Play</button>
+          <div class="ferr" id="pl-ferr" hidden>
+            <p id="pl-ferr-text"></p>
+            <div class="extra" id="pl-ferr-extra"></div>
+            <button class="ghost" id="pl-freport" type="button" hidden>Save a report</button>
+            <p class="hint" id="pl-freport-msg" hidden></p>
+          </div>
+        </form>
+
+        <div class="status" id="pl-status" data-state="ready" role="status" aria-live="polite" hidden>
+          <div class="field"><span class="l">Room</span><p class="val" id="pl-room"></p></div>
+          <div class="field">
+            <span class="l">Status</span>
+            <p class="val" id="pl-headline">Ready.</p>
+            <ol class="seq" id="pl-seq" aria-label="Session progress" hidden>
+              <li data-s="todo" title="Prepare"></li>
+              <li data-s="todo" title="Connect"></li>
+              <li data-s="todo" title="Start"></li>
+              <li data-s="todo" title="Play"></li>
+              <li data-s="todo" title="Finish"></li>
+            </ol>
+          </div>
+          <div class="field" id="pl-conn-row" hidden><span class="l">Connection</span><p class="val" id="pl-detail"></p></div>
+          <div class="extra" id="pl-err-extra" hidden></div>
+          <button class="primary alt" id="pl-stop" type="button" hidden>Stop session</button>
+          <button class="primary alt" id="pl-release-hold" type="button" hidden>Release held items now</button>
+          <button class="primary alt" id="pl-force-stop" type="button" hidden>Force-stop the runner</button>
+          <button class="primary alt" id="pl-report" type="button" hidden>Save a report</button>
+          <button class="primary alt" id="pl-back" type="button" hidden>Back</button>
+          <p class="hint" id="pl-stopmsg" hidden></p>
+        </div>
+        <div id="pl-notes" class="notes"></div>
+      </div>
+    </section>
+
+    <section id="ppanel-tracker" role="tabpanel" aria-labelledby="ptab-tracker" hidden>
+      <div class="trk" id="trk-body"></div>
+    </section>
+
+    <section id="ppanel-options" role="tabpanel" aria-labelledby="ptab-options" hidden>
+      <form class="opts" id="opts-form" autocomplete="off"></form>
+      <div class="actions">
+        <button class="primary" type="button" id="save-yaml">Save YAML</button>
+        <button class="secondary" type="button" id="show-yaml" aria-expanded="false" aria-controls="o-yaml">Show YAML</button>
+      </div>
+    </section>
+
+    <section id="ppanel-guide" aria-label="Guide" hidden></section>
+  </main>
+  <footer class="winfoot"><p>You can close this window at any time. Quitting the game ends the session; your normal saves are never touched.</p><p id="pl-demo" hidden></p></footer>
+</div>
+</div>
+<div id="dev" hidden>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">P</span><div><h1>Pragmata AP (dev)</h1><div class="sub">Archipelago launcher</div></div></div>
+  <div id="phase-pill" class="pill" role="status" aria-live="polite">Connecting...</div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections" id="tabs">
+  <button role="tab" id="tab-overview" aria-controls="p-overview" aria-selected="true" data-tab="overview">Overview</button>
+  <button role="tab" id="tab-install" aria-controls="p-install" aria-selected="false" tabindex="-1" data-tab="install">Install</button>
+  <button role="tab" id="tab-yaml" aria-controls="p-yaml" aria-selected="false" tabindex="-1" data-tab="yaml">Game &amp; YAML</button>
+  <button role="tab" id="tab-play" aria-controls="p-play" aria-selected="false" tabindex="-1" data-tab="play">Connect &amp; Play</button>
+  <button role="tab" id="tab-saves" aria-controls="p-saves" aria-selected="false" tabindex="-1" data-tab="saves">Saves</button>
+  <button role="tab" id="tab-console" aria-controls="p-console" aria-selected="false" tabindex="-1" data-tab="console">Console</button>
+  <button role="tab" id="tab-report" aria-controls="p-report" aria-selected="false" tabindex="-1" data-tab="report">Report a bug</button>
+  <button role="tab" id="tab-guide" aria-controls="p-guide" aria-selected="false" tabindex="-1" data-tab="guide">Guide</button>
+</nav>
+<main id="main" tabindex="-1">
+  <section id="p-overview" role="tabpanel" aria-labelledby="tab-overview"></section>
+  <section id="p-install" role="tabpanel" aria-labelledby="tab-install" hidden></section>
+  <section id="p-yaml" role="tabpanel" aria-labelledby="tab-yaml" hidden></section>
+  <section id="p-play" role="tabpanel" aria-labelledby="tab-play" hidden></section>
+  <section id="p-saves" role="tabpanel" aria-labelledby="tab-saves" hidden></section>
+  <section id="p-console" role="tabpanel" aria-labelledby="tab-console" hidden></section>
+  <section id="p-report" role="tabpanel" aria-labelledby="tab-report" hidden></section>
+  <section id="p-guide" role="tabpanel" aria-labelledby="tab-guide" hidden></section>
+</main>
+<dialog id="scope-dialog" aria-labelledby="scope-title"></dialog>
+</div>
+<footer class="devbar" id="devbar" hidden>
+  <span><button type="button" id="dev-toggle" class="link" aria-pressed="false">Dev view</button> <span id="versions" class="muted"></span></span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

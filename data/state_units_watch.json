@@ -1,0 +1,3648 @@
+{
+ "schema": "pragmata.state_units_watch/1",
+ "units": [
+  {
+   "hash": 10842760,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "D-I-3355-8 System Overview",
+   "ap_location_id": 414080952168,
+   "flags": []
+  },
+  {
+   "hash": 13401678,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 10",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 18406239,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st14_106 Data Log: Re: How's it Going? [de21cc21]",
+   "ap_location_id": 141920935363,
+   "flags": []
+  },
+  {
+   "hash": 21911470,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 68",
+   "ap_location_id": 431648653578,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 24689670,
+   "kind": "red_gate",
+   "mask": 2,
+   "name": "st20_203",
+   "ap_location_id": 152138371034,
+   "flags": []
+  },
+  {
+   "hash": 36990288,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st50_502 Data Log: URGENT: Emailing as Phones Are Down [b05613f6]",
+   "ap_location_id": 142235946044,
+   "flags": []
+  },
+  {
+   "hash": 56695865,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_202 Data Log: Gift Books [ffd31398]",
+   "ap_location_id": 141613123442,
+   "flags": []
+  },
+  {
+   "hash": 60698712,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": "RC Car",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 502176376495
+    }
+   ]
+  },
+  {
+   "hash": 62639756,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st14_106 Data Log: Welcome to the Solar Power Plant [78111648]",
+   "ap_location_id": 144145621324,
+   "flags": []
+  },
+  {
+   "hash": 74484750,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 08",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 96299117,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Dr. Higgins \u2013 Availability",
+   "ap_location_id": 412091985911,
+   "flags": []
+  },
+  {
+   "hash": 102879946,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 40",
+   "ap_location_id": 432752704449,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 103632954,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "The Blue Earth",
+   "ap_location_id": 412555355630,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 155565408,
+   "kind": "hacking_node",
+   "mask": 128,
+   "name": "Expose",
+   "ap_location_id": 310130205562,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 163051433,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Shockwave Gun",
+   "ap_location_id": 170349327588,
+   "flags": []
+  },
+  {
+   "hash": 200705387,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Cell 6",
+   "ap_location_id": 543372364897,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 214203869,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Building Plans",
+   "ap_location_id": 414122928246,
+   "flags": []
+  },
+  {
+   "hash": 219388818,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Cell 0",
+   "ap_location_id": 541095271198,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 227795961,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 5",
+   "ap_location_id": 410065148655,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 236419554,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 02",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 237347916,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 14",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 246035829,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 17",
+   "ap_location_id": 433527076749,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 267966065,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 07",
+   "ap_location_id": 432357235046,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 289699213,
+   "kind": "red_gate",
+   "mask": 2,
+   "name": "st30_300",
+   "ap_location_id": 151166244510,
+   "flags": []
+  },
+  {
+   "hash": 300317150,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Bingo",
+   "ap_location_id": 551666646754,
+   "flags": []
+  },
+  {
+   "hash": 314515220,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "An Executive Order",
+   "ap_location_id": 411187634519,
+   "flags": []
+  },
+  {
+   "hash": 317590919,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 18",
+   "ap_location_id": 432765509898,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 333122050,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 10",
+   "ap_location_id": 543206114036,
+   "flags": []
+  },
+  {
+   "hash": 342442553,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Mini Cabin Figures",
+   "ap_location_id": 410089210719,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 342991236,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_304 Data Log: Bot Disposal Costs [a5e7e00a]",
+   "ap_location_id": 140686901455,
+   "flags": []
+  },
+  {
+   "hash": 345763250,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_302 Data Log: Strong Soldiers [7829418e]",
+   "ap_location_id": 143856497173,
+   "flags": []
+  },
+  {
+   "hash": 356051457,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 11",
+   "ap_location_id": 542236226148,
+   "flags": []
+  },
+  {
+   "hash": 356240248,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 15",
+   "ap_location_id": 432111007978,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 366073468,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 5",
+   "ap_location_id": 543243018466,
+   "flags": []
+  },
+  {
+   "hash": 367411739,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 08",
+   "ap_location_id": 430900111278,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 376587572,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 19",
+   "ap_location_id": 432125727746,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 381684974,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 2",
+   "ap_location_id": 543190792627,
+   "flags": []
+  },
+  {
+   "hash": 383266758,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 42",
+   "ap_location_id": 431406878571,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 406032905,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "In the Lunafilament Lab",
+   "ap_location_id": 413850514070,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 419227462,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 20",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 428346481,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_600 Data Log: Cultivation Test in Progress [7605eead]",
+   "ap_location_id": 140013819991,
+   "flags": []
+  },
+  {
+   "hash": 428413046,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Thoughts of Earth",
+   "ap_location_id": 413730516008,
+   "flags": []
+  },
+  {
+   "hash": 452832162,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Help Me",
+   "ap_location_id": 412116658309,
+   "flags": []
+  },
+  {
+   "hash": 474062809,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_206 Data Log: What the hell... [bd9bae64]",
+   "ap_location_id": 144123328985,
+   "flags": []
+  },
+  {
+   "hash": 494541585,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Jackhammer",
+   "ap_location_id": 170605205392,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 516590156,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st14_100 Data Log: WARNING: Severe Tremor Detected [6e5b4991]",
+   "ap_location_id": 142039219022,
+   "flags": []
+  },
+  {
+   "hash": 523299909,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 67",
+   "ap_location_id": 430125714306,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 535441607,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Eight",
+   "ap_location_id": 410629584151,
+   "flags": []
+  },
+  {
+   "hash": 544376004,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 26",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 546576816,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location",
+    "unnamed"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 502923484769
+    }
+   ]
+  },
+  {
+   "hash": 546869640,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 02",
+   "ap_location_id": 432753186103,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 557148559,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 14",
+   "ap_location_id": 540067663973,
+   "flags": []
+  },
+  {
+   "hash": 573897331,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_201 Data Log: Always Carry an Impact Barrier! [4fc288a0]",
+   "ap_location_id": 144095384338,
+   "flags": []
+  },
+  {
+   "hash": 575907778,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 7",
+   "ap_location_id": 411217485220,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 576830109,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 15",
+   "ap_location_id": 542923032057,
+   "flags": []
+  },
+  {
+   "hash": 579964156,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Eight's Plan",
+   "ap_location_id": 413870995082,
+   "flags": []
+  },
+  {
+   "hash": 590166868,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 52",
+   "ap_location_id": 433507352608,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 594303752,
+   "kind": "story_key_item",
+   "mask": 128,
+   "name": "Gen Chip",
+   "ap_location_id": 510536157967,
+   "flags": []
+  },
+  {
+   "hash": 595356488,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 01",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 596202926,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "A Deadly Secret",
+   "ap_location_id": 412675631073,
+   "flags": []
+  },
+  {
+   "hash": 613927672,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 2",
+   "ap_location_id": 540947785383,
+   "flags": []
+  },
+  {
+   "hash": 623892513,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 23",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 645334371,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 33",
+   "ap_location_id": 433254098144,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 689878224,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 60",
+   "ap_location_id": 432349920280,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 690202999,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Fast Moves",
+   "ap_location_id": 320397281855,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 690472951,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Daisy",
+   "ap_location_id": 412534642908,
+   "flags": []
+  },
+  {
+   "hash": 701726680,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_404 Data Log: Breaking News from Delphi [3883ff9a]",
+   "ap_location_id": 143787793849,
+   "flags": []
+  },
+  {
+   "hash": 702254527,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 48",
+   "ap_location_id": 433455215422,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 708513001,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 09",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 713657173,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Drone Hive",
+   "ap_location_id": 173305459778,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 718311996,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 34",
+   "ap_location_id": 432565421853,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 719272227,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "March of the Walkers",
+   "ap_location_id": 410481496075,
+   "flags": []
+  },
+  {
+   "hash": 721719092,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 12",
+   "ap_location_id": 540939314727,
+   "flags": []
+  },
+  {
+   "hash": 725482672,
+   "kind": "story_key_item",
+   "mask": 128,
+   "name": "Reactor",
+   "ap_location_id": 513991451950,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 744144015,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Sparkling Lunum",
+   "ap_location_id": 412625699062,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 775612873,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Grip Gun",
+   "ap_location_id": 171447797337,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 783743748,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_502 Data Log: Terra Dome 2 Suspension Notice [b86c7700]",
+   "ap_location_id": 140427646024,
+   "flags": []
+  },
+  {
+   "hash": 796307962,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_602 Data Log: LunaDigger Sensor Adjustments [51556f98]",
+   "ap_location_id": 141518923591,
+   "flags": []
+  },
+  {
+   "hash": 805550472,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 10",
+   "ap_location_id": 432366784078,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 812276401,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 9",
+   "ap_location_id": 412367834324,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 830066272,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Humans and Mannequins",
+   "ap_location_id": 414172970535,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 860467045,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Charge Piercer",
+   "ap_location_id": 174135553227,
+   "flags": []
+  },
+  {
+   "hash": 866628003,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Cell 8",
+   "ap_location_id": 543098012851,
+   "flags": []
+  },
+  {
+   "hash": 897453041,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 11",
+   "ap_location_id": 541325675672,
+   "flags": []
+  },
+  {
+   "hash": 903493621,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 0",
+   "ap_location_id": 541054420380,
+   "flags": []
+  },
+  {
+   "hash": 910868986,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 70",
+   "ap_location_id": 431134789501,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 911942583,
+   "kind": "hacking_node",
+   "mask": 128,
+   "name": "Freeze",
+   "ap_location_id": 313583665094,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 938089998,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Notice: Pet Bot Lottery Application",
+   "ap_location_id": 410121223669,
+   "flags": []
+  },
+  {
+   "hash": 944080694,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_501 Data Log: GeoScience Lab Development Plan [e80bdf93]",
+   "ap_location_id": 141600890072,
+   "flags": []
+  },
+  {
+   "hash": 945339526,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 55",
+   "ap_location_id": 431437285487,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 965086498,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Cell 7",
+   "ap_location_id": 540697431740,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 967667619,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "What Must Be Done",
+   "ap_location_id": 410599238806,
+   "flags": []
+  },
+  {
+   "hash": 968151339,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Cell 1",
+   "ap_location_id": 541095206727,
+   "flags": []
+  },
+  {
+   "hash": 971153301,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 1",
+   "ap_location_id": 543663150888,
+   "flags": []
+  },
+  {
+   "hash": 972649695,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 8",
+   "ap_location_id": 413222047036,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 979991955,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 6",
+   "ap_location_id": 542136279256,
+   "flags": []
+  },
+  {
+   "hash": 986598622,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 2",
+   "ap_location_id": 540685850523,
+   "flags": []
+  },
+  {
+   "hash": 1008756641,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Fw:Fw:Fw:Fw: Return to Earth Request",
+   "ap_location_id": 410534972967,
+   "flags": []
+  },
+  {
+   "hash": 1010019990,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location",
+    "unnamed"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 502565300507
+    }
+   ]
+  },
+  {
+   "hash": 1016857254,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_401 Data Log: Today's Work Schedule [4db34fec]",
+   "ap_location_id": 143303954518,
+   "flags": []
+  },
+  {
+   "hash": 1028629837,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Pulse Carbine",
+   "ap_location_id": 170426898372,
+   "flags": []
+  },
+  {
+   "hash": 1039425231,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 5",
+   "ap_location_id": 543496603963,
+   "flags": []
+  },
+  {
+   "hash": 1039906556,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 37",
+   "ap_location_id": 431874528000,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1042964762,
+   "kind": "perk_level",
+   "mask": 4294967295,
+   "name": "perk 1042964762 (level rows)",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1059784751,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "The Doctor's Final Rites",
+   "ap_location_id": 412181091399,
+   "flags": []
+  },
+  {
+   "hash": 1077929076,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 36",
+   "ap_location_id": 431916486850,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1078759660,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 71",
+   "ap_location_id": 431082573475,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1096697848,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_403 Data Log: Lab Incident and Cause [3a9c5bda]",
+   "ap_location_id": 142525403874,
+   "flags": []
+  },
+  {
+   "hash": 1107688515,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Lim Cannon",
+   "ap_location_id": 172644661682,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1112460092,
+   "kind": "red_gate",
+   "mask": 2,
+   "name": "st60_403",
+   "ap_location_id": 152413479531,
+   "flags": []
+  },
+  {
+   "hash": 1123299822,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": "Skateboard",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 501043256332
+    }
+   ]
+  },
+  {
+   "hash": 1131885180,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 54",
+   "ap_location_id": 432098230226,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1135647102,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "So Bored Out of My Mind",
+   "ap_location_id": 413811987412,
+   "flags": []
+  },
+  {
+   "hash": 1147259676,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Boost Mode (hacking mode)",
+   "ap_location_id": 322170132406,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1154240407,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Triple Bingo",
+   "ap_location_id": 554198216438,
+   "flags": []
+  },
+  {
+   "hash": 1157166976,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st14_100 Data Log [e369aedd]",
+   "ap_location_id": 141605032093,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1157533530,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 19",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1176481911,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 8",
+   "ap_location_id": 543576124905,
+   "flags": []
+  },
+  {
+   "hash": 1189307844,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Combust Mode (hacking mode)",
+   "ap_location_id": 320340541927,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1221217244,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 10",
+   "ap_location_id": 540702802138,
+   "flags": []
+  },
+  {
+   "hash": 1223985452,
+   "kind": "red_gate",
+   "mask": 2,
+   "name": "st40_501",
+   "ap_location_id": 150398470455,
+   "flags": []
+  },
+  {
+   "hash": 1233188749,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 01",
+   "ap_location_id": 432612079709,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1239936030,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 13",
+   "ap_location_id": 541639034658,
+   "flags": []
+  },
+  {
+   "hash": 1244857244,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 09",
+   "ap_location_id": 433436974191,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1248388546,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 47",
+   "ap_location_id": 430159486212,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1265969621,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 10.2",
+   "ap_location_id": 412730956297,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1292996346,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Confidential Delphi Information",
+   "ap_location_id": 411074062324,
+   "flags": []
+  },
+  {
+   "hash": 1297194001,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_200 Data Log: Nice Find! [cd8bf8f5]",
+   "ap_location_id": 140476510304,
+   "flags": []
+  },
+  {
+   "hash": 1297405371,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 15",
+   "ap_location_id": 543822173318,
+   "flags": []
+  },
+  {
+   "hash": 1299438017,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 04",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1301554222,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Diana's Creation #2",
+   "ap_location_id": 414019179429,
+   "flags": []
+  },
+  {
+   "hash": 1311167245,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 64",
+   "ap_location_id": 431720803128,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1311236165,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 03",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1317660761,
+   "kind": "hacking_node",
+   "mask": 128,
+   "name": "Heat",
+   "ap_location_id": 311221197648,
+   "flags": []
+  },
+  {
+   "hash": 1319144301,
+   "kind": "data_log",
+   "mask": 1,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "shared_hash_unbindable",
+    "unnamed"
+   ]
+  },
+  {
+   "hash": 1341851213,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 06",
+   "ap_location_id": 432199368647,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1345362102,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 28",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1363364141,
+   "kind": "story_key_item",
+   "mask": 128,
+   "name": "Unresolved Key Item 1363364141",
+   "ap_location_id": 512439617274,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1366827453,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Triple Bingo",
+   "ap_location_id": 551477580831,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1369810640,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_202 Data Log: Urban Recreation Project [8747c626]",
+   "ap_location_id": 141377170844,
+   "flags": []
+  },
+  {
+   "hash": 1370716065,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Data Bank Access Request: Pragmata",
+   "ap_location_id": 411189156269,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1375808112,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_501 Data Log: Growing Trees [5f8afe96]",
+   "ap_location_id": 143506833604,
+   "flags": []
+  },
+  {
+   "hash": 1379549660,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Critical Shot",
+   "ap_location_id": 320389269167,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1390905256,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "The Versatile Lunafilament",
+   "ap_location_id": 410916703731,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1392397376,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 10.3",
+   "ap_location_id": 411649828547,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1395437775,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 63",
+   "ap_location_id": 432665235951,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1406777265,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 20",
+   "ap_location_id": 431956084880,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1407281639,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 11",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1424509206,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Message Delivery Failed",
+   "ap_location_id": 414085655444,
+   "flags": []
+  },
+  {
+   "hash": 1431102965,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 25",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1449486519,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 13",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1449550544,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": "Globe (st14_104)",
+   "ap_location_id": 533602345359,
+   "flags": [
+    "bound_not_default_enabled"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 502977510051
+    }
+   ]
+  },
+  {
+   "hash": 1469547792,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 3",
+   "ap_location_id": 541632635998,
+   "flags": []
+  },
+  {
+   "hash": 1482617651,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Cell 3",
+   "ap_location_id": 543698935673,
+   "flags": []
+  },
+  {
+   "hash": 1483342368,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 44",
+   "ap_location_id": 433033872479,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1490041168,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 10",
+   "ap_location_id": 542223624341,
+   "flags": []
+  },
+  {
+   "hash": 1496223635,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Cell 5",
+   "ap_location_id": 541484842645,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1503388191,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 43",
+   "ap_location_id": 433602963219,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1504483110,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Decoy Generator",
+   "ap_location_id": 172170691424,
+   "flags": []
+  },
+  {
+   "hash": 1532732314,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 21",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1564015563,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Cell 4",
+   "ap_location_id": 540701129066,
+   "flags": []
+  },
+  {
+   "hash": 1566237225,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Separate Ways",
+   "ap_location_id": 411375769779,
+   "flags": []
+  },
+  {
+   "hash": 1582299950,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_600 Data Log: Cultivation Test in Progress [fd23da94]",
+   "ap_location_id": 141837638093,
+   "flags": []
+  },
+  {
+   "hash": 1585667794,
+   "kind": "hacking_node",
+   "mask": 128,
+   "name": "Decode",
+   "ap_location_id": 312261806406,
+   "flags": []
+  },
+  {
+   "hash": 1591398633,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st50_502 Data Log: Test Pragmata Exclusion/Registration [6a7d7831]",
+   "ap_location_id": 143872252027,
+   "flags": []
+  },
+  {
+   "hash": 1591402201,
+   "kind": "key_item",
+   "mask": 128,
+   "name": "Earth Memory",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 500606555673
+    }
+   ]
+  },
+  {
+   "hash": 1612467394,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Looking at Dead Filament",
+   "ap_location_id": 410697083049,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1630456705,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Notice for Earth Cargo and Returnees",
+   "ap_location_id": 411575719794,
+   "flags": []
+  },
+  {
+   "hash": 1633278995,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 03",
+   "ap_location_id": 433521034593,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1641706646,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 56",
+   "ap_location_id": 433266841234,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1650242729,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location",
+    "unnamed"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 500281716496
+    }
+   ]
+  },
+  {
+   "hash": 1685615129,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 13",
+   "ap_location_id": 542232044098,
+   "flags": []
+  },
+  {
+   "hash": 1688632058,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st50_400 Data Log: Higgins Lab \u2013 Authorized Access Only [a2800113]",
+   "ap_location_id": 141679298203,
+   "flags": []
+  },
+  {
+   "hash": 1695047997,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 8",
+   "ap_location_id": 543460298112,
+   "flags": []
+  },
+  {
+   "hash": 1705524863,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 22",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1712028955,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_600 Data Log: Cultivation Test in Progress [aafcf9b3]",
+   "ap_location_id": 141554394600,
+   "flags": []
+  },
+  {
+   "hash": 1716221658,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Lockdown Procedures",
+   "ap_location_id": 411808813710,
+   "flags": []
+  },
+  {
+   "hash": 1727493218,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 32",
+   "ap_location_id": 431837462202,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1798192645,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 15",
+   "ap_location_id": 541334059264,
+   "flags": []
+  },
+  {
+   "hash": 1801551511,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 28",
+   "ap_location_id": 430387508495,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1806194567,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 30",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1822581544,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 05",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1830690619,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 66",
+   "ap_location_id": 433078101171,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1858989822,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 4",
+   "ap_location_id": 543856299791,
+   "flags": []
+  },
+  {
+   "hash": 1870392839,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 6",
+   "ap_location_id": 410660457203,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1880317575,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 7",
+   "ap_location_id": 540171067567,
+   "flags": []
+  },
+  {
+   "hash": 1900627057,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_106 Data Log: Internal Glossary: Lunafilament [57c4661e]",
+   "ap_location_id": 144100101909,
+   "flags": []
+  },
+  {
+   "hash": 1908363473,
+   "kind": "ability",
+   "mask": 4294967295,
+   "name": "Overdrive",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1915459934,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 3",
+   "ap_location_id": 412728976556,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1920072410,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st60_402 Data Log: Cradle Logistics Network Overview [ab6b2777]",
+   "ap_location_id": 144286183918,
+   "flags": []
+  },
+  {
+   "hash": 1934460929,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "A New Position",
+   "ap_location_id": 410723186126,
+   "flags": []
+  },
+  {
+   "hash": 1946268900,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 04",
+   "ap_location_id": 433319734780,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 1951767408,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": "Flowers",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 502234966177
+    }
+   ]
+  },
+  {
+   "hash": 1958129358,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 24",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 1966150077,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": "Balloons",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 503309219518
+    }
+   ]
+  },
+  {
+   "hash": 1991518084,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Security",
+   "ap_location_id": 413139464440,
+   "flags": []
+  },
+  {
+   "hash": 1998624891,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_205 Data Log: Re: Excavation Bot Malfunction [8de32a12]",
+   "ap_location_id": 143654984278,
+   "flags": []
+  },
+  {
+   "hash": 2000522881,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "This Week's Replicator Meal Menu",
+   "ap_location_id": 411227752752,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2017460878,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 7",
+   "ap_location_id": 541478884080,
+   "flags": []
+  },
+  {
+   "hash": 2020771643,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Read Earth Memory Guide",
+   "ap_location_id": 413912672954,
+   "flags": []
+  },
+  {
+   "hash": 2041117096,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Cell 2",
+   "ap_location_id": 542356942781,
+   "flags": []
+  },
+  {
+   "hash": 2075877862,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Shocking Results",
+   "ap_location_id": 413617715086,
+   "flags": []
+  },
+  {
+   "hash": 2082648899,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 07",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 2111254791,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Rumor of a Human-Like Android",
+   "ap_location_id": 413911768987,
+   "flags": []
+  },
+  {
+   "hash": 2114840674,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 65",
+   "ap_location_id": 433886453273,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2118996327,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_301 Data Log: Handling the Lim Recycler [9f9dbec8]",
+   "ap_location_id": 143787253219,
+   "flags": []
+  },
+  {
+   "hash": 2125415721,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 5",
+   "ap_location_id": 542386672525,
+   "flags": []
+  },
+  {
+   "hash": 2128176982,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 2",
+   "ap_location_id": 412128090768,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2135431851,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 12",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 2139373739,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Cell 5",
+   "ap_location_id": 543970095142,
+   "flags": []
+  },
+  {
+   "hash": 2155260681,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_201 Data Log: Facility Guide: Terra Dome [e079accd]",
+   "ap_location_id": 142416849066,
+   "flags": []
+  },
+  {
+   "hash": 2186558575,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Bingo",
+   "ap_location_id": 550796190649,
+   "flags": []
+  },
+  {
+   "hash": 2186678824,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 41",
+   "ap_location_id": 431861982283,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2198084687,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_300 Data Log: Perfect Imitations [72c05afb]",
+   "ap_location_id": 142613184866,
+   "flags": []
+  },
+  {
+   "hash": 2208997515,
+   "kind": "perk_level",
+   "mask": 4294967295,
+   "name": "perk 2208997515 (level rows)",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 2253119052,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "EC Thrusters",
+   "ap_location_id": 321066708485,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2263433746,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 6",
+   "ap_location_id": 540728200718,
+   "flags": []
+  },
+  {
+   "hash": 2268047730,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 69",
+   "ap_location_id": 430852917839,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2307755804,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 39",
+   "ap_location_id": 433943685717,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2337773990,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 35",
+   "ap_location_id": 433148344681,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2344504736,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_302 Data Log: Happy Birthday, Thomas! [c358adc4]",
+   "ap_location_id": 140014362582,
+   "flags": []
+  },
+  {
+   "hash": 2355403255,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 31",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 2362492429,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 12",
+   "ap_location_id": 540842603817,
+   "flags": []
+  },
+  {
+   "hash": 2365119386,
+   "kind": "perk_level",
+   "mask": 4294967295,
+   "name": "perk 2365119386 (level rows)",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 2390251630,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 10.1",
+   "ap_location_id": 411236225938,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2399416610,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st50_505 Data Log: D-I-0336-7 Shutdown Record [b7da457a]",
+   "ap_location_id": 143763348840,
+   "flags": []
+  },
+  {
+   "hash": 2407118386,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Confidential: Recent Contam. Report",
+   "ap_location_id": 413319074495,
+   "flags": []
+  },
+  {
+   "hash": 2420827925,
+   "kind": "ability",
+   "mask": 4294967295,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location",
+    "unnamed"
+   ]
+  },
+  {
+   "hash": 2425271648,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 46",
+   "ap_location_id": 432786812675,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2427932221,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Stasis Net",
+   "ap_location_id": 171842042546,
+   "flags": []
+  },
+  {
+   "hash": 2429803748,
+   "kind": "key_item",
+   "mask": 128,
+   "name": "Red Gate Key",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 2442027674,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 22",
+   "ap_location_id": 431159117082,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2451589641,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st72_100 Data Log: To Cabin 1.0 Data Access Users [7e091231]",
+   "ap_location_id": 142018624311,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2476905046,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 62",
+   "ap_location_id": 431296397308,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2481250673,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 9",
+   "ap_location_id": 542628302220,
+   "flags": []
+  },
+  {
+   "hash": 2481915581,
+   "kind": "ability",
+   "mask": 4294967295,
+   "name": "Scan",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 2482782786,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_200 Data Log: New York, Back Then [b6cdeb1c]",
+   "ap_location_id": 141870409572,
+   "flags": []
+  },
+  {
+   "hash": 2500564904,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_504 Data Log: Dad's Room [27e36756]",
+   "ap_location_id": 141109533399,
+   "flags": []
+  },
+  {
+   "hash": 2508630824,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 24",
+   "ap_location_id": 433222917160,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2540123991,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Bingo",
+   "ap_location_id": 550690782976,
+   "flags": []
+  },
+  {
+   "hash": 2544407042,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Object Scan",
+   "ap_location_id": 323456980186,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2547730379,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 74",
+   "ap_location_id": 430913758135,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2555854127,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 16",
+   "ap_location_id": 432980484282,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2588557857,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Dear Daddy",
+   "ap_location_id": 410647134503,
+   "flags": []
+  },
+  {
+   "hash": 2590817292,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_203 Data Log: Lunafilament Trees [ed3da9cf]",
+   "ap_location_id": 141052206425,
+   "flags": []
+  },
+  {
+   "hash": 2600297974,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 25",
+   "ap_location_id": 432494475871,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2600790876,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Sticky Bombs",
+   "ap_location_id": 171719466211,
+   "flags": []
+  },
+  {
+   "hash": 2620883957,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Riot Blaster",
+   "ap_location_id": 173806615144,
+   "flags": []
+  },
+  {
+   "hash": 2623890513,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 75",
+   "ap_location_id": 431104353261,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2629333698,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Impact Barrier",
+   "ap_location_id": 173296349611,
+   "flags": []
+  },
+  {
+   "hash": 2646821742,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 14",
+   "ap_location_id": 430254478991,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2655839687,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 45",
+   "ap_location_id": 431338974318,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2680303556,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 30",
+   "ap_location_id": 434204099182,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2706398742,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 29",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 2715487418,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_600 Data Log: Emergency Response Manual [e591124f]",
+   "ap_location_id": 140211224615,
+   "flags": []
+  },
+  {
+   "hash": 2716541145,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": "Crayons",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 501150254587
+    }
+   ]
+  },
+  {
+   "hash": 2717791696,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 1",
+   "ap_location_id": 412336898103,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2722397831,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 13",
+   "ap_location_id": 541674712662,
+   "flags": []
+  },
+  {
+   "hash": 2725083881,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 0",
+   "ap_location_id": 540104685647,
+   "flags": []
+  },
+  {
+   "hash": 2738055843,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Nourishment for the Soul",
+   "ap_location_id": 411189467895,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2742245745,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 29",
+   "ap_location_id": 430706636734,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2767692531,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_300 Data Log: Area Guide: Meteorology Sim Lab [5b3e4c63]",
+   "ap_location_id": 140988572850,
+   "flags": []
+  },
+  {
+   "hash": 2776294780,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "A Dangerous Discovery?",
+   "ap_location_id": 411014852089,
+   "flags": []
+  },
+  {
+   "hash": 2809659598,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 50",
+   "ap_location_id": 430576245643,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2817286685,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": "Tent",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 504130378839
+    }
+   ]
+  },
+  {
+   "hash": 2819452367,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 8",
+   "ap_location_id": 541370107775,
+   "flags": []
+  },
+  {
+   "hash": 2820089276,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "To My Dearest Daisy",
+   "ap_location_id": 410567850403,
+   "flags": []
+  },
+  {
+   "hash": 2820153309,
+   "kind": "ability",
+   "mask": 4294967295,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location",
+    "unnamed"
+   ]
+  },
+  {
+   "hash": 2844172236,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Cell 4",
+   "ap_location_id": 544238857929,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2846760165,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Triple Bingo",
+   "ap_location_id": 550541016798,
+   "flags": []
+  },
+  {
+   "hash": 2849766164,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 1",
+   "ap_location_id": 543217308611,
+   "flags": []
+  },
+  {
+   "hash": 2881746178,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Fw:Fw: Return to Earth Request",
+   "ap_location_id": 410378491401,
+   "flags": []
+  },
+  {
+   "hash": 2882810775,
+   "kind": "red_gate",
+   "mask": 2,
+   "name": "st20_403",
+   "ap_location_id": 150861863692,
+   "flags": []
+  },
+  {
+   "hash": 2884830879,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 9",
+   "ap_location_id": 541979042883,
+   "flags": []
+  },
+  {
+   "hash": 2895930827,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_304 Data Log: Re: Re: Rumors About Dr. Higgins [acb911b5]",
+   "ap_location_id": 142468474408,
+   "flags": []
+  },
+  {
+   "hash": 2900974600,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Cell 1",
+   "ap_location_id": 542085248690,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2924169784,
+   "kind": "red_gate",
+   "mask": 2,
+   "name": "st30_502",
+   "ap_location_id": 150215999294,
+   "flags": []
+  },
+  {
+   "hash": 2924640178,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 57",
+   "ap_location_id": 431100321872,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2932755518,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Cell 3",
+   "ap_location_id": 541379203008,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2936942807,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 38",
+   "ap_location_id": 430032257910,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2943737081,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 13",
+   "ap_location_id": 432144832342,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2944270335,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st14_110 Data Log: The Holo-Wall [fd9d0e89]",
+   "ap_location_id": 143976272791,
+   "flags": []
+  },
+  {
+   "hash": 2944706308,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Cell 8",
+   "ap_location_id": 542614118233,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2952479022,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 51",
+   "ap_location_id": 433740161306,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2960685315,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Bot Scan",
+   "ap_location_id": 324001222411,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 2972313164,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 4",
+   "ap_location_id": 543300864161,
+   "flags": []
+  },
+  {
+   "hash": 3003955230,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_101 Data Log: Lunum Mine Excavation Status [909dac4a]",
+   "ap_location_id": 140893959185,
+   "flags": []
+  },
+  {
+   "hash": 3018886873,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Bingo Tier 3",
+   "ap_location_id": 553493318697,
+   "flags": []
+  },
+  {
+   "hash": 3043149750,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_600 Data Log: Cultivation Test in Progress [c8cd9755]",
+   "ap_location_id": 142905611260,
+   "flags": []
+  },
+  {
+   "hash": 3047426060,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 05",
+   "ap_location_id": 434084435153,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3056422312,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 18",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 3074270727,
+   "kind": "hacking_node",
+   "mask": 128,
+   "name": "Chain",
+   "ap_location_id": 310236626915,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3082748217,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 12",
+   "ap_location_id": 543812240114,
+   "flags": []
+  },
+  {
+   "hash": 3084090558,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": "Slide",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 503057326135
+    }
+   ]
+  },
+  {
+   "hash": 3089057011,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Bingo Tier 3",
+   "ap_location_id": 552780749665,
+   "flags": []
+  },
+  {
+   "hash": 3113033466,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_600 Data Log: Cultivation Test in Progress [e26f1402]",
+   "ap_location_id": 142503894677,
+   "flags": []
+  },
+  {
+   "hash": 3116155272,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 49",
+   "ap_location_id": 430695330126,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3117102839,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Diana's Creation #1",
+   "ap_location_id": 410718237781,
+   "flags": []
+  },
+  {
+   "hash": 3126380942,
+   "kind": "red_gate",
+   "mask": 2,
+   "name": "st40_301",
+   "ap_location_id": 151241657968,
+   "flags": []
+  },
+  {
+   "hash": 3128189688,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Test Android \u2013 Pragmata",
+   "ap_location_id": 413179067970,
+   "flags": []
+  },
+  {
+   "hash": 3136906403,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location",
+    "unnamed"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 502300547182
+    }
+   ]
+  },
+  {
+   "hash": 3139689273,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_200 Data Log: Lunar Hideout [8d2fcb0b]",
+   "ap_location_id": 141606137446,
+   "flags": []
+  },
+  {
+   "hash": 3154903204,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "A Deadly Conclusion",
+   "ap_location_id": 414178722261,
+   "flags": []
+  },
+  {
+   "hash": 3167645570,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_306 Data Log: Facility Guide: Closed Test Area [ba5a61c6]",
+   "ap_location_id": 141818754213,
+   "flags": []
+  },
+  {
+   "hash": 3175103836,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "The Doctor is Out",
+   "ap_location_id": 412948408615,
+   "flags": []
+  },
+  {
+   "hash": 3183340999,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Code Generator",
+   "ap_location_id": 173668196328,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3218651586,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 14",
+   "ap_location_id": 541124204649,
+   "flags": []
+  },
+  {
+   "hash": 3236190310,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_205 Data Log: WARNING: Cleanroom Usage [08eade21]",
+   "ap_location_id": 141702635621,
+   "flags": []
+  },
+  {
+   "hash": 3256436069,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 27",
+   "ap_location_id": 430753484125,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3257637902,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 27",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 3257709813,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 72",
+   "ap_location_id": 432501614848,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3272249625,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 1",
+   "ap_location_id": 540185043325,
+   "flags": []
+  },
+  {
+   "hash": 3307769399,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Cell 7",
+   "ap_location_id": 540620430375,
+   "flags": []
+  },
+  {
+   "hash": 3320209826,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Homing Missiles",
+   "ap_location_id": 170953614263,
+   "flags": []
+  },
+  {
+   "hash": 3344978850,
+   "kind": "shelter_unit",
+   "mask": 1,
+   "name": "Diana Drawing 1",
+   "ap_location_id": 501418236859,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3345336964,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Offense Mode (hacking mode)",
+   "ap_location_id": 323447129438,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3348214148,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Bingo Tier 3",
+   "ap_location_id": 550004030245,
+   "flags": []
+  },
+  {
+   "hash": 3372994762,
+   "kind": "ability",
+   "mask": 4294967295,
+   "name": "Deletion Protocol",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 3400111869,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Re: Re: LunaDigger's Gone Berserk!",
+   "ap_location_id": 414090497102,
+   "flags": []
+  },
+  {
+   "hash": 3409470610,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 6",
+   "ap_location_id": 543216950980,
+   "flags": []
+  },
+  {
+   "hash": 3425208304,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st60_600 Data Log: Time to Say Goodbye [b465e96d]",
+   "ap_location_id": 142039459732,
+   "flags": []
+  },
+  {
+   "hash": 3435362708,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 9",
+   "ap_location_id": 541266694744,
+   "flags": []
+  },
+  {
+   "hash": 3440652198,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location",
+    "unnamed"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 503678783676
+    }
+   ]
+  },
+  {
+   "hash": 3446543427,
+   "kind": "red_gate",
+   "mask": 2,
+   "name": "st60_500",
+   "ap_location_id": 151180624932,
+   "flags": []
+  },
+  {
+   "hash": 3500916395,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_203 Data Log: Vanishing Act [b7ecf1f8]",
+   "ap_location_id": 143038923703,
+   "flags": []
+  },
+  {
+   "hash": 3516715133,
+   "kind": "weapon",
+   "mask": 128,
+   "name": null,
+   "ap_location_id": 172934767417,
+   "flags": [
+    "bound_not_default_enabled",
+    "unnamed"
+   ]
+  },
+  {
+   "hash": 3530230425,
+   "kind": "story_key_item",
+   "mask": 128,
+   "name": "Unresolved Key Item 3530230425",
+   "ap_location_id": 513672192013,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3553535700,
+   "kind": "ability",
+   "mask": 4294967295,
+   "name": "Lim Eraser",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 3575258041,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Re:Re: Higgins Lab \u2013 Sec. Office",
+   "ap_location_id": 413253933356,
+   "flags": []
+  },
+  {
+   "hash": 3575509088,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Hybrid Mode (hacking mode)",
+   "ap_location_id": 323606235510,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3581855532,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 21",
+   "ap_location_id": 434148688720,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3599545133,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 58",
+   "ap_location_id": 434062435261,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3605947348,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Performance Tests",
+   "ap_location_id": 414125918161,
+   "flags": []
+  },
+  {
+   "hash": 3613536690,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Photon Laser",
+   "ap_location_id": 171510168259,
+   "flags": []
+  },
+  {
+   "hash": 3648932492,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 3",
+   "ap_location_id": 543735576591,
+   "flags": []
+  },
+  {
+   "hash": 3689632657,
+   "kind": "red_gate",
+   "mask": 2,
+   "name": "st30_600",
+   "ap_location_id": 152582849800,
+   "flags": []
+  },
+  {
+   "hash": 3696928684,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Bingo Tier 3",
+   "ap_location_id": 552550592186,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3715964608,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_600 Data Log: Cultivation Test in Progress [8382391e]",
+   "ap_location_id": 143509616675,
+   "flags": []
+  },
+  {
+   "hash": 3735227779,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Strike Mode (hacking mode)",
+   "ap_location_id": 323903762785,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3736728228,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 7",
+   "ap_location_id": 542666058009,
+   "flags": []
+  },
+  {
+   "hash": 3744410999,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 12",
+   "ap_location_id": 431983177539,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3747073103,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Access Log Notice",
+   "ap_location_id": 410830993770,
+   "flags": []
+  },
+  {
+   "hash": 3756522970,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Under Attack",
+   "ap_location_id": 414106426643,
+   "flags": []
+  },
+  {
+   "hash": 3758550818,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st40_201 Data Log: Safe Routes in the Lunum Mines [8c3b5d0a]",
+   "ap_location_id": 141593864697,
+   "flags": []
+  },
+  {
+   "hash": 3766177029,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 31",
+   "ap_location_id": 433347091511,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3792307217,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 11",
+   "ap_location_id": 433426599000,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3810885086,
+   "kind": "ability",
+   "mask": 4294967295,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location",
+    "unnamed"
+   ]
+  },
+  {
+   "hash": 3841733814,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Cradle Infiltration Log - Day 4",
+   "ap_location_id": 413989663887,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3845344863,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Cell 0",
+   "ap_location_id": 541454086755,
+   "flags": []
+  },
+  {
+   "hash": 3850366568,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 0",
+   "ap_location_id": 543117110133,
+   "flags": []
+  },
+  {
+   "hash": 3868049696,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Cell 2",
+   "ap_location_id": 542526588355,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 3872836126,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Fw:Fw:Fw: Return to Earth Request",
+   "ap_location_id": 412835777202,
+   "flags": []
+  },
+  {
+   "hash": 3873676031,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Emergence of Pragmata's Personality",
+   "ap_location_id": 410778664334,
+   "flags": []
+  },
+  {
+   "hash": 3874593843,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 4",
+   "ap_location_id": 542332958501,
+   "flags": []
+  },
+  {
+   "hash": 3876623883,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st60_404 Data Log: Important Notice [da1c68d4]",
+   "ap_location_id": 140635065614,
+   "flags": []
+  },
+  {
+   "hash": 3885236782,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Bingo",
+   "ap_location_id": 553569536784,
+   "flags": []
+  },
+  {
+   "hash": 3885851230,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_500 Data Log: Routine Check Report [62b456d6]",
+   "ap_location_id": 142953188580,
+   "flags": []
+  },
+  {
+   "hash": 3889127890,
+   "kind": "hacking_node",
+   "mask": 128,
+   "name": "Multihack",
+   "ap_location_id": 310491762710,
+   "flags": []
+  },
+  {
+   "hash": 3929263919,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": "CRT TV",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 501257526687
+    }
+   ]
+  },
+  {
+   "hash": 3944162426,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 16",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 3970737334,
+   "kind": "earth_memory",
+   "mask": 128,
+   "name": null,
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location",
+    "unnamed"
+   ],
+   "extra_bindings": [
+    {
+     "mask": 512,
+     "ap_location_id": 501081033537
+    }
+   ]
+  },
+  {
+   "hash": 3971828943,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 17",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 3977659249,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Re: Hologram Surveillance",
+   "ap_location_id": 412321976098,
+   "flags": []
+  },
+  {
+   "hash": 4030456549,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st30_500 Data Log: Signal Interference Protection [b6331d51]",
+   "ap_location_id": 142994011342,
+   "flags": []
+  },
+  {
+   "hash": 4037185199,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 06",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 4054486431,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Family",
+   "ap_location_id": 410008218011,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4063943238,
+   "kind": "hacking_node",
+   "mask": 128,
+   "name": "Drain",
+   "ap_location_id": 313768373918,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4081737981,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Please Forgive Me",
+   "ap_location_id": 411350713449,
+   "flags": []
+  },
+  {
+   "hash": 4085891812,
+   "kind": "hacking_node",
+   "mask": 128,
+   "name": "Confuse",
+   "ap_location_id": 313511028965,
+   "flags": []
+  },
+  {
+   "hash": 4092418926,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 0 Cell 6",
+   "ap_location_id": 541978186085,
+   "flags": []
+  },
+  {
+   "hash": 4119417385,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 4 Bingo",
+   "ap_location_id": 552480833420,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4133191251,
+   "kind": "purchased_ability",
+   "mask": 128,
+   "name": "Auto-hacking",
+   "ap_location_id": 321627930958,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4163032209,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Triple Bingo",
+   "ap_location_id": 552897986967,
+   "flags": []
+  },
+  {
+   "hash": 4168710851,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 73",
+   "ap_location_id": 430540297059,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4174064579,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 59",
+   "ap_location_id": 432869332410,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4174632782,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Cell 11",
+   "ap_location_id": 542910790449,
+   "flags": []
+  },
+  {
+   "hash": 4185895353,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 26",
+   "ap_location_id": 431742103564,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4187462108,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 61",
+   "ap_location_id": 431692205276,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4191270525,
+   "kind": "perk_level",
+   "mask": 4294967295,
+   "name": "perk 4191270525 (level rows)",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 4191563249,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Re: Rumor of a Human-Like Android",
+   "ap_location_id": 410752443115,
+   "flags": []
+  },
+  {
+   "hash": 4193968944,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Nectar's Pretty Sweet",
+   "ap_location_id": 411969061366,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4197528595,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 23",
+   "ap_location_id": 434124289410,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4209966062,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 2 Cell 14",
+   "ap_location_id": 542218863983,
+   "flags": []
+  },
+  {
+   "hash": 4231409943,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Triple Bingo",
+   "ap_location_id": 552196403273,
+   "flags": []
+  },
+  {
+   "hash": 4245722996,
+   "kind": "data_log",
+   "mask": 1,
+   "name": "st20_105 Data Log: Area Closed for Testing [083b02d9]",
+   "ap_location_id": 142550508333,
+   "flags": []
+  },
+  {
+   "hash": 4251594225,
+   "kind": "ability",
+   "mask": 4294967295,
+   "name": "Cleanse",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 4255817750,
+   "kind": "art_gallery",
+   "mask": 1,
+   "name": "Artwork 53",
+   "ap_location_id": 430331394988,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4256731341,
+   "kind": "figure",
+   "mask": 4294967295,
+   "name": "Figure 15",
+   "ap_location_id": null,
+   "flags": [
+    "no_own_catalog_location"
+   ]
+  },
+  {
+   "hash": 4270655927,
+   "kind": "archive_entry",
+   "mask": 1,
+   "name": "Seven",
+   "ap_location_id": 411106392786,
+   "flags": []
+  },
+  {
+   "hash": 4274713338,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 1 Cell 3",
+   "ap_location_id": 543955321757,
+   "flags": []
+  },
+  {
+   "hash": 4281100518,
+   "kind": "weapon",
+   "mask": 128,
+   "name": "Hacking Mines",
+   "ap_location_id": 170914794787,
+   "flags": [
+    "bound_not_default_enabled"
+   ]
+  },
+  {
+   "hash": 4288506889,
+   "kind": "stamp_purchase",
+   "mask": 1,
+   "name": "Board 3 Bingo Tier 3",
+   "ap_location_id": 550195142964,
+   "flags": []
+  }
+ ]
+}
