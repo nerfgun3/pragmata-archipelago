@@ -1,4 +1,4 @@
-# PRAGMATA Archipelago 0.1.1
+# PRAGMATA Archipelago 0.1.2
 
 An [Archipelago](https://archipelago.gg) randomizer for PRAGMATA. The items and abilities you would normally pick up
 are shuffled across the game, or across every game in a multiworld, and the game's own rewards at those spots are
@@ -27,8 +27,8 @@ Everything else is in the download.
 ## What is in the download
 
 - `pragmata.apworld`: the world for Archipelago.
-- `PragmataAP-0.1.1.zip`: the launcher and the mod, plus what they need to run: Python 3.13.5 (embeddable) with
-  websockets, REFramework (nightly-01433 `dinput8.dll`) and a copy of Archipelago 0.6.8's core, which the launcher's
+- `PragmataAP-0.1.2.zip`: the launcher and the mod, plus what they need to run: Python 3.13.5 (embeddable) with
+  websockets and certifi, REFramework (nightly-01433 `dinput8.dll`) and a copy of Archipelago 0.6.8's core, which the launcher's
   Tracker tab uses to show what is in logic.
 
 Nothing is installed system-wide. The launcher keeps its own data in `%LOCALAPPDATA%\PragmataAP`. When you press Play it
@@ -41,7 +41,7 @@ build or another mod loader), the launcher stops and asks you to move it out fir
 1. Install `pragmata.apworld`: double-click it and Archipelago installs it for you, or copy it into the
    `custom_worlds` folder of your Archipelago install. Then restart Archipelago.
 2. Turn Steam Cloud off for PRAGMATA.
-3. Unzip `PragmataAP-0.1.1.zip` to any folder you can write to.
+3. Unzip `PragmataAP-0.1.2.zip` to any folder you can write to.
 4. Make your player YAML (the launcher's Options tab can save one for you), then generate a seed and host it, or join
    someone else's room.
 
@@ -145,7 +145,7 @@ the game.
 PRAGMATA is a game by Capcom. This is an unofficial fan project, not affiliated with or endorsed by Capcom or the
 Archipelago project. You need your own copy of the game; no game files or assets are included. The mod hooks into the
 running game, so use it at your own risk. The project is MIT licensed (see `LICENSE`). The download also contains
-programs by other people (REFramework, Python, websockets and the core of Archipelago); their licenses are in
+programs by other people (REFramework, Python, websockets, certifi and the core of Archipelago); their licenses are in
 `THIRD_PARTY_NOTICES.md`, which sits next to this README in the download and in the repository.
 
 ## Credits

@@ -737,7 +737,7 @@ async def connect_websocket(
     """Open a websockets connection to ``url``.
 
     ``url`` must pass :func:`bridge.config.validate_loopback_url` or, as an explicit opt-in,
-    :func:`bridge.config.validate_remote_url`; TLS verification stays at the library defaults. Returns the
+    :func:`bridge.config.validate_remote_url`; ``wss://`` uses :func:`bridge.tls.client_context`. Returns the
     transport and a close coroutine. Callers validate first; this is the only place a socket is opened, so the
     URL is checked again here.
     """
@@ -750,8 +750,10 @@ async def connect_websocket(
 
     import websockets  # optional dependency, imported lazily
 
+    from .tls import ssl_for
+
     ws = await asyncio.wait_for(
-        websockets.connect(url, open_timeout=open_timeout, max_size=None),
+        websockets.connect(url, open_timeout=open_timeout, max_size=None, ssl=ssl_for(url)),
         timeout=open_timeout,
     )
     transport = _WebsocketTransport(ws)

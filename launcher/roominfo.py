@@ -11,8 +11,10 @@ import asyncio
 import json
 import re
 import socket
+import ssl
 
 from bridge.config import REMOTE_HOSTS, ConfigError, validate_remote_url
+from bridge.tls import ssl_for
 
 LOOPBACK_HOSTS = ("localhost", "127.0.0.1")
 _SEED_RE = re.compile(r"[A-Za-z0-9._-]{1,64}\Z")  # the runner's --seed pattern (tools/live_session.py)
@@ -79,7 +81,7 @@ async def afetch_room_info(host: str, port: int, timeout: float = 8) -> dict:
 
     async def _probe():
         async with websockets.connect(url, open_timeout=timeout, max_size=MAX_FRAME, proxy=None,
-                                      ping_interval=None) as ws:
+                                      ping_interval=None, ssl=ssl_for(url)) as ws:
             return await ws.recv()
 
     try:
@@ -93,6 +95,9 @@ async def afetch_room_info(host: str, port: int, timeout: float = 8) -> dict:
             f"{where} refused the connection. The server may not be running or the port changed.") from None
     except websockets.exceptions.WebSocketException as exc:
         raise RoomUnavailable(f"{where} is not an Archipelago room ({type(exc).__name__}).") from None
+    except ssl.SSLCertVerificationError as exc:
+        raise RoomUnavailable(f"Could not connect to {where}: the server's certificate could not be checked "
+                              f"({exc.verify_message or exc.reason}).") from None
     except OSError as exc:
         raise RoomUnavailable(f"Could not connect to {where}: {exc.strerror or type(exc).__name__}.") from None
     return parse_room_info(raw)

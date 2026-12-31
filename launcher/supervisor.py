@@ -37,7 +37,7 @@ from launcher.session_texts import (  # noqa: F401 - re-exported for the tests a
 from launcher.session_views import SessionViewsMixin
 from launcher.steam_restart import SteamRestartMixin
 
-LAUNCHER_VERSION = "0.1.1"
+LAUNCHER_VERSION = "0.1.2"
 
 
 def _default_deps() -> dict:
