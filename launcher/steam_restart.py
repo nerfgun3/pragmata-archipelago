@@ -70,7 +70,12 @@ class SteamRestartMixin:
                     from launcher import pool
                     if self._game_running() is not False:
                         raise RuntimeError("PRAGMATA is running")
-                    if pend["template"] is None:   # release: no template, archive everything and leave it empty
+                    if pend.get("restore") is not None:   # a returning seed: clear the folder, put its saved files in
+                        if pend is not self._pending_clear or not self._pending_clear_valid(pend):
+                            raise RuntimeError("the pending restore is no longer valid; nothing was touched")
+                        self._restore_files(pend["pid"], pend["folder"], pend["restore"])
+                        res = {"archived": None, "extras": None}
+                    elif pend["template"] is None:   # release: no template, archive everything and leave it empty
                         if pend is not self._pending_clear or not self._pending_clear_valid(pend):
                             raise RuntimeError("the pending clear is no longer valid; nothing was touched")
                         res = pool.archive_and_clear(Path(layout.app_dir) / "remote", pend["folder"],
@@ -79,7 +84,7 @@ class SteamRestartMixin:
                     else:
                         res = pool.prepare_for_new_seed(Path(layout.app_dir) / "remote", pend["folder"],
                                                         pend["template"], steam_running=False, home=self.home)
-                    if pend["template"] is None:
+                    if pend["template"] is None and pend.get("restore") is None:
                         self._drop_clear_marker(pend["pid"])
                     self._pending_clear = None
                     self._log_recovery({"note": "seed_step_cleared", "folder": pend["folder"],

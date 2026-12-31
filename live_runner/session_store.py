@@ -13,6 +13,7 @@ from typing import Any, Callable, Optional
 
 from bridge import AP_GAME
 from bridge.journal import Identity, IdentityConflict, Journal
+from bridge.slot_key import slot_key, slot_name_error
 from bridge.native_session_grant import FAMILY_WEAPON, SESSION_GRANT_FAMILIES, WEAPON_ALLOWLIST
 from bridge.snapshot_checks import reject_duplicate_keys
 from live_runner.constants import (
@@ -29,9 +30,12 @@ def utc_stamp() -> str:
 
 
 def session_dir_for(session_root: str, seed: str, slot: str) -> Path:
-    if not (SAFE_NAME.match(seed) and SAFE_NAME.match(slot)):
-        raise SessionError("seed / slot must match [A-Za-z0-9._-]{1,64} for the persistent session path")
-    return Path(session_root) / f"{seed}-{slot}"
+    if not SAFE_NAME.match(seed):
+        raise SessionError("seed must match [A-Za-z0-9._-]{1,64} for the persistent session path")
+    err = slot_name_error(slot)
+    if err:
+        raise SessionError(err)
+    return Path(session_root) / f"{seed}-{slot_key(slot)}"
 
 
 def _pid_alive(pid: int) -> bool:

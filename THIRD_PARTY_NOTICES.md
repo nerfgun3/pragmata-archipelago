@@ -1,6 +1,6 @@
 # Third-party notices
 
-PRAGMATA Archipelago (0.1.0) is licensed under the MIT License (see LICENSE). It uses, bundles or adapts the
+PRAGMATA Archipelago (0.1.1) is licensed under the MIT License (see LICENSE). It uses, bundles or adapts the
 components below. Each section gives the version, upstream source, license, where it is used, and the full license text.
 No PRAGMATA game files or assets are included in this project.
 

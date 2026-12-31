@@ -254,7 +254,31 @@ def read_assignments(reg) -> dict:
         v = d.get(f)
         if isinstance(v, dict) and isinstance(v.get("profile_id"), str):
             out[f] = {"profile_id": v["profile_id"], "assigned_utc": str(v.get("assigned_utc", ""))}
+            if isinstance(v.get("last_used_utc"), str):    # 0.1.0 registries have no such field
+                out[f]["last_used_utc"] = v["last_used_utc"]
     return out
+
+
+def last_used(entry) -> str:
+    """When the seed in an assignment was last played; an entry without the field falls back to when it was assigned."""
+    return str(entry.get("last_used_utc") or entry.get("assigned_utc") or "")
+
+
+def lru_order(reg, exclude=None) -> list:
+    """[(folder, assignment)] of the assigned folders, least recently played first (folder name breaks ties)."""
+    a = [(f, v) for f, v in read_assignments(reg).items() if v and v["profile_id"] != exclude]
+    return sorted(a, key=lambda fv: (last_used(fv[1]), fv[0]))
+
+
+def touch(reg, profile_id) -> bool:
+    """Record that `profile_id`'s seed was played now (its folder's last_used_utc)."""
+    a = read_assignments(reg)
+    for f, v in a.items():
+        if v and v["profile_id"] == profile_id:
+            v["last_used_utc"] = _utc()
+            _write(reg, a, read_evicted(reg))
+            return True
+    return False
 
 
 def read_evicted(reg) -> dict:
@@ -263,14 +287,25 @@ def read_evicted(reg) -> dict:
 
 
 def _write(reg, assignments: dict, evicted: dict) -> None:
-    data = dict(assignments)
+    """Writes the registry; fields this code does not know (in an entry or at the top level) are kept."""
+    raw = _read_raw(reg)
+    data = {k: v for k, v in raw.items() if k not in POOL_FOLDERS and k != EVICTED_KEY}
+    for f, v in assignments.items():
+        if v:
+            old = raw.get(f)
+            same = isinstance(old, dict) and old.get("profile_id") == v["profile_id"]
+            data[f] = {**(old if same else {}), **v}
+        else:
+            data[f] = None
     if evicted:
         data[EVICTED_KEY] = evicted
     _atomic_json(Path(reg), data)
 
 
-FRIENDLY_FULL_TEXT = ("PRAGMATA AP can keep 4 AP seeds at once on this PC and all 4 are in use. There is no button to "
-                      "free one in this version yet; press Save a report and send it, and we will help you free one.")
+FRIENDLY_FULL_TEXT = ("All 4 AP save folders are in use and none can be stored away yet: each holds progress that is not "
+                      "backed up in the launcher's library. Play one of your older seeds once and quit the game "
+                      "normally (the launcher then backs it up), then press Play again. If that does not help, press "
+                      "Save a report.")
 
 
 def peek(reg, profile_id, friendly=False):
@@ -293,11 +328,37 @@ def assign(reg, profile_id, friendly=False) -> str:
     folder = peek(reg, profile_id, friendly)
     a = read_assignments(reg)
     if a[folder] is None:
-        a[folder] = {"profile_id": profile_id, "assigned_utc": _utc()}
+        a[folder] = {"profile_id": profile_id, "assigned_utc": _utc(), "last_used_utc": _utc()}
         ev = read_evicted(reg)
         ev.pop(profile_id, None)
         _write(reg, a, ev)
     return folder
+
+
+def take_over(reg, folder, profile_id, *, victim=None, victim_gen=None, keep_evicted=False) -> None:
+    """Give `folder` to `profile_id`. A current holder (`victim`) is recorded under `evicted` with the folder, the time
+    and the library gen that holds its save. `keep_evicted` leaves the new holder's own evicted record in place (a
+    restore drops it only when the files are back, drop_evicted)."""
+    a = read_assignments(reg)
+    ev = read_evicted(reg)
+    cur = a.get(folder)
+    if cur and cur["profile_id"] != profile_id:
+        if victim is None or cur["profile_id"] != victim:
+            raise PoolError(f"{folder} is held by another seed than expected; nothing was changed")
+        ev[victim] = {"folder": folder, "evicted_utc": _utc(), "gen": victim_gen}
+    elif cur is None and victim is not None:
+        raise PoolError(f"{folder} is not held by {victim} any more; nothing was changed")
+    if not keep_evicted:
+        ev.pop(profile_id, None)
+    now = _utc()
+    a[folder] = {"profile_id": profile_id, "assigned_utc": now, "last_used_utc": now}
+    _write(reg, a, ev)
+
+
+def drop_evicted(reg, profile_id) -> None:
+    ev = read_evicted(reg)
+    if ev.pop(profile_id, None) is not None:
+        _write(reg, read_assignments(reg), ev)
 
 
 def release(reg, profile_id, *, evict=False) -> bool:

@@ -1,8 +1,13 @@
 """Player-facing texts of the session supervisor."""
 CLOUD_TEXT = ("Steam Cloud for PRAGMATA must be off: in Steam open PRAGMATA > Properties > General "
               "and switch Steam Cloud off.")
-EVICTED_TEXT = ("This seed's save is kept in the launcher's library but not in a game save folder; "
-                "restoring it is not supported yet.")
+EVICTED_TEXT = ("This seed's AP save is stored in the launcher's library, not in a game save folder. "
+                "Press Play to bring it back.")
+RESTORE_TEXT = ("Bringing back your AP save for this seed. Steam has to close for a moment so the launcher can put "
+                "the save files in place, then Steam starts again.")
+EVICT_NOTE = ("To make room, your AP save for seed {seed} ({slot}, last played {date}) was stored in the launcher's "
+              "library. It comes back automatically if you play that seed again.")
+RESTORE_NOTE = "Bringing back your AP save for this seed (Steam restarts once)."
 RELAUNCHED_TEXT = ("PRAGMATA was started again before your saves were restored. Quit it; "
                    "next time press Play in the launcher.")
 GAME_QUIT_TEXT = "Quit the game first; the launcher never closes your game."

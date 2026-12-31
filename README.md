@@ -1,4 +1,4 @@
-# PRAGMATA Archipelago 0.1.0
+# PRAGMATA Archipelago 0.1.1
 
 An [Archipelago](https://archipelago.gg) randomizer for PRAGMATA. The items and abilities you would normally pick up
 are shuffled across the game, or across every game in a multiworld, and the game's own rewards at those spots are
@@ -27,7 +27,7 @@ Everything else is in the download.
 ## What is in the download
 
 - `pragmata.apworld`: the world for Archipelago.
-- `PragmataAP-0.1.0.zip`: the launcher and the mod, plus what they need to run: Python 3.13.5 (embeddable) with
+- `PragmataAP-0.1.1.zip`: the launcher and the mod, plus what they need to run: Python 3.13.5 (embeddable) with
   websockets, REFramework (nightly-01433 `dinput8.dll`) and a copy of Archipelago 0.6.8's core, which the launcher's
   Tracker tab uses to show what is in logic.
 
@@ -41,7 +41,7 @@ build or another mod loader), the launcher stops and asks you to move it out fir
 1. Install `pragmata.apworld`: double-click it and Archipelago installs it for you, or copy it into the
    `custom_worlds` folder of your Archipelago install. Then restart Archipelago.
 2. Turn Steam Cloud off for PRAGMATA.
-3. Unzip `PragmataAP-0.1.0.zip` to any folder you can write to.
+3. Unzip `PragmataAP-0.1.1.zip` to any folder you can write to.
 4. Make your player YAML (the launcher's Options tab can save one for you), then generate a seed and host it, or join
    someone else's room.
 
@@ -81,8 +81,9 @@ Saves are tied to your Steam account, so there is no start save: every run start
   loaded.
 - If the PC or the launcher crashes during a session, just start the launcher again. It picks the session up, removes
   leftover mod files and checks your normal saves.
-- The launcher keeps the AP saves of up to four seeds at a time. There is no button to free one yet; if all four are
-  in use, press "Save a report" and ask for help on GitHub.
+- The launcher keeps the four most recently played seeds ready in the game's save location and stores older ones in
+  its own library automatically. If you play an older seed again, its save comes back by itself (Steam restarts once
+  when needed). The library copy is never deleted by the launcher.
 
 Please don't:
 - start PRAGMATA from Steam while a session is set up;

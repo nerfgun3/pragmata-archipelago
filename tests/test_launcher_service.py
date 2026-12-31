@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from bridge.slot_key import slot_key  # noqa: E402
 from launcher import service as svc_mod  # noqa: E402
 from launcher import yaml_options  # noqa: E402
 
@@ -250,16 +251,25 @@ class RouteTests(Base):
         name, values = yaml_options.from_yaml(doc["yaml"])
         self.assertEqual((name, values["accessibility"]), ("Lucy", "minimal"))
         self.assertEqual(doc["yaml"], yaml_options.to_yaml("Lucy", {"accessibility": "minimal"}))
-        st, bad = self.jreq("POST", "/api/yaml/render", {"name": "bad name!", "values": {}})
+        st, bad = self.jreq("POST", "/api/yaml/render", {"name": "x" * 17, "values": {}})
         self.assertFalse(bad["ok"])
+        st, dotted = self.jreq("POST", "/api/yaml/render", {"name": "nJoy.TJ", "values": {}})
+        self.assertTrue(dotted["ok"])
+        self.assertEqual(yaml_options.from_yaml(dotted["yaml"])[0], "nJoy.TJ")
         st, bad = self.jreq("POST", "/api/yaml/render", {"name": "Lucy", "values": {"accessibility": "zzz"}})
         self.assertFalse(bad["ok"])
         st, saved = self.jreq("POST", "/api/yaml/save", {"name": "Lucy", "values": {}})
         self.assertTrue(saved["ok"])
         self.assertEqual(Path(saved["path"]), self.home / "yaml" / "Lucy.yaml")
         self.assertEqual(yaml_options.from_yaml(Path(saved["path"]).read_text())[0], "Lucy")
-        st, bad = self.jreq("POST", "/api/yaml/save", {"name": "../evil", "values": {}})
+        st, bad = self.jreq("POST", "/api/yaml/save", {"name": "Archipelago", "values": {}})
         self.assertFalse(bad["ok"])
+        # a name with path characters is a valid slot name; the file name comes from the key, never the name
+        st, evil = self.jreq("POST", "/api/yaml/save", {"name": "../evil", "values": {}})
+        self.assertTrue(evil["ok"])
+        self.assertEqual(Path(evil["path"]).parent, self.home / "yaml")
+        self.assertEqual(Path(evil["path"]).name, slot_key("../evil") + ".yaml")
+        self.assertEqual(yaml_options.from_yaml(Path(evil["path"]).read_text(encoding="utf-8"))[0], "../evil")
         self.assertFalse((self.home / "evil.yaml").exists())
 
 

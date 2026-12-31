@@ -44,7 +44,7 @@ class Store(unittest.TestCase):
             self.assertEqual(P.list_profiles(tmp), [])
 
     def test_validation(self):
-        for kw in (dict(id="../x"), dict(id=".."), dict(id=""), dict(slot="a b"), dict(slot="x" * 17),
+        for kw in (dict(id="../x"), dict(id=".."), dict(id=""), dict(slot="Archipelago"), dict(slot="x" * 17), dict(slot="a\tb"),
                    dict(seed_name="bad seed"), dict(host="example.com"), dict(host="192.168.1.2"),
                    dict(port=0), dict(port=70000), dict(port="1"), dict(label=" ")):
             with self.assertRaises(P.ProfileError, msg=kw):

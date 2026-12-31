@@ -17,6 +17,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 
+from bridge.slot_key import slot_key, slot_name_error  # noqa: E402
 from launcher import paths as _paths  # noqa: E402
 
 # Pinned build identity passed to the runner.
@@ -55,7 +56,7 @@ def _sha256_file(path) -> str:
 
 def known_catalog_sha(repo, profile, home=None) -> str | None:
     """The catalog sha256 this profile's seed was generated with (runner-written slot_info.json), or None."""
-    p = _paths.sessions_root(repo, home) / f"{profile.seed_name}-{profile.slot}" / "slot_info.json"
+    p = _paths.sessions_root(repo, home) / f"{profile.seed_name}-{slot_key(profile.slot)}" / "slot_info.json"
     try:
         sha = json.loads(p.read_text(encoding="utf-8")).get("catalog_sha256")
     except (OSError, ValueError, AttributeError):
@@ -103,9 +104,11 @@ def compose_argv(profile, layout, *, repo=REPO, session_dir=None, run_dir, stop_
                  pins=PINS, python_exe=None, draft=None, break_stale_lock=False,
                  password=False, home=None) -> list[str]:
     repo = Path(repo)
-    for what, val in (("seed", profile.seed_name), ("slot", profile.slot)):
-        if not isinstance(val, str) or not _SAFE_NAME.match(val):
-            raise RunnerError(f"{what} {val!r} must match [A-Za-z0-9._-]{{1,64}}")
+    if not isinstance(profile.seed_name, str) or not _SAFE_NAME.match(profile.seed_name):
+        raise RunnerError(f"seed {profile.seed_name!r} must match [A-Za-z0-9._-]{{1,64}}")
+    err = slot_name_error(profile.slot)
+    if err:
+        raise RunnerError(err)
     catalog_rel = resolve_catalog(repo, profile, home)
     draft_rel = draft if draft is not None else DEFAULT_DRAFT
     dpath = Path(draft_rel)

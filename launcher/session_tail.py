@@ -152,6 +152,11 @@ class SessionTailMixin:
                     gen = rd.snapshot_ap_folder(self._sm(), st["profile"], layout.app_dir / "remote", st["ap_dir"])
                     st["new_gen"] = gen
                     self._event(note="AP folder snapshotted", new_gen=gen)
+                    try:
+                        from launcher import pool
+                        pool.touch(self._registry(), st["profile"])
+                    except Exception:  # noqa: BLE001 - bookkeeping only
+                        pass
             else:
                 self._event(note="game never started: no snapshot")
             if st.get("real_manifest") is not None and not st.get("real_checked"):

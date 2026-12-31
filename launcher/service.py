@@ -23,6 +23,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
+from bridge.slot_key import slot_key
 from launcher import paths as _paths
 from launcher import tracker, yaml_options
 
@@ -592,7 +593,7 @@ def _r_yaml_save(svc, body, q):
         return 200, {"ok": False, "error": "invalid", "text": str(e), "errors": [str(e)]}
     d = svc.home / "yaml"
     d.mkdir(parents=True, exist_ok=True)
-    path = d / f"{name}.yaml"
+    path = d / f"{slot_key(name)}.yaml"
     _atomic_write(path, text)
     return 200, {"ok": True, "path": str(path), "yaml": text}
 
@@ -673,7 +674,7 @@ def _tracker_profile(svc, repo: Path):
         return None
     dirs = [d for d in root.iterdir() if d.is_dir()]
     slot = (svc.supervisor.last_play() or {}).get("slot")
-    mine = [d for d in dirs if slot and d.name.endswith("-" + slot)]
+    mine = [d for d in dirs if slot and d.name.endswith("-" + slot_key(slot))]
     pool = mine or [d for d in dirs if (d / tracker.SLOT_INFO).is_file()]
     if not pool:
         return None

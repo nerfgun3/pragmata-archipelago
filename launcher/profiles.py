@@ -15,13 +15,13 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from bridge.config import REMOTE_HOSTS
+from bridge.slot_key import slot_name_error
 
 LOOPBACK_HOSTS = ("localhost", "127.0.0.1")
 ALLOWED_HOSTS = tuple(REMOTE_HOSTS) + LOOPBACK_HOSTS
 DEFAULT_PORT = 38281
 _ID_RE = re.compile(r"[A-Za-z0-9._-]{1,64}\Z")
 _SEED_RE = _ID_RE  # same pattern as the runner's --seed
-_SLOT_RE = re.compile(r"[A-Za-z0-9_-]{1,16}\Z")
 
 
 class ProfileError(ValueError):
@@ -65,8 +65,9 @@ class Profile:
             raise ProfileError(f"id {self.id!r} must match [A-Za-z0-9._-]{{1,64}}")
         if not self.label.strip():
             raise ProfileError("label must not be empty")
-        if not _SLOT_RE.match(self.slot):
-            raise ProfileError(f"slot {self.slot!r} must be 1-16 letters, digits, '-' or '_'")
+        err = slot_name_error(self.slot)
+        if err:
+            raise ProfileError(err)
         if not _SEED_RE.match(self.seed_name):
             raise ProfileError(f"seed_name {self.seed_name!r} must match [A-Za-z0-9._-]{{1,64}}")
         _check_host_port(self.host, self.port)

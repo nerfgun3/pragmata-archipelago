@@ -6,6 +6,7 @@ import dataclasses
 import json
 import re
 
+from bridge.slot_key import slot_key, slot_name_error
 from launcher.api_support import ApiError, api_method, json_safe, write_json_atomic
 from launcher.install import is_baseline
 from launcher.session_constants import ACTIVE_PHASES, SAVE_MODE, TUTORIAL_RELEASE_MARKER
@@ -32,6 +33,11 @@ class SessionStartMixin:
             from launcher import pool
             layout = self._get_layout()
             ap_dir = self._ap_folder(pid, assign=True)
+            if ap_dir in pool.POOL_FOLDERS:
+                try:
+                    pool.touch(self._registry(), pid)     # least-recently-played order for making room later
+                except Exception:  # noqa: BLE001 - bookkeeping only
+                    pass
             tpl = self._template_for(profile)
             if sm.latest_gen(pid) is None and tpl is not None and ap_dir in pool.POOL_FOLDERS:
                 pool.prepare_for_new_seed(layout.app_dir / "remote", ap_dir, tpl,
@@ -91,7 +97,10 @@ class SessionStartMixin:
         except Exception as e:  # noqa: BLE001
             self._room_state = ("error", str(e))
             raise ApiError("room_unavailable", str(e))
-        pid = re.sub(r"[^A-Za-z0-9._-]", "_", f"{room['seed_name']}-{slot}")[:64]
+        err = slot_name_error(slot)
+        if err:
+            raise ApiError("bad_slot", err)
+        pid = re.sub(r"[^A-Za-z0-9._-]", "_", f"{room['seed_name']}-{slot_key(slot)}")[:64]
         try:
             if (self.P.profile_dir(self.home, pid) / "profile.json").exists():
                 try:
@@ -134,7 +143,7 @@ class SessionStartMixin:
             self._revert_play_install(by_session)
             return {"ok": False, "error": "pool", "text": f"Could not prepare the AP save folders: {e}"}
         try:
-            seeded = self._seed_step(pid)
+            seeded = self._pool_room_step(pid) or self._seed_step(pid)
         except Exception as e:  # noqa: BLE001
             seeded = {"ok": False, "error": "pool", "text": f"Could not prepare the AP save folder: {e}"}
         if seeded:
@@ -163,7 +172,11 @@ class SessionStartMixin:
             write_json_atomic(self.home / "last_play.json", {"address": f"{host}:{port}", "slot": slot})
         except OSError:
             pass
-        return {"ok": True, "phase": r["phase"], "sid": r["sid"]}
+        out = {"ok": True, "phase": r["phase"], "sid": r["sid"]}
+        if getattr(self, "_pool_note", None):
+            out["note"] = self._pool_note
+            self._pool_note = None
+        return out
 
     def _revert_play_install(self, by_session):
         """play() failed after installing: return to baseline right away (best effort, never forced)."""

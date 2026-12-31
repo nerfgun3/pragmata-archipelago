@@ -5,14 +5,18 @@ followed by the player options; the reader accepts only that shape. Hidden and d
 suppress_spare_coins, dev_allow_keep_rewards, test_placement_*) are never shown or written, and
 ``vanilla_rewards: keep`` is not offered.
 
-Player names are stricter than Archipelago's own rules (like ``ap_local_session.validate_slot``, since the slot also
-becomes a runner path component): 1-16 ASCII letters, digits, ``-`` and ``_``, so no placeholders, spaces or braces.
+Player names follow Archipelago's own rule (``bridge.slot_key``): 1-16 characters of any kind (spaces, dots, Unicode,
+``{number}``-style placeholders), not exactly "Archipelago", no control characters. A name that is not a plain word is
+written as a double-quoted YAML string so a YAML parser reads back exactly the same text. Paths never use the name
+itself, only ``slot_key(name)``.
 """
 
 from __future__ import annotations
 
 import json
 import re
+
+from bridge.slot_key import slot_name_error
 
 GAME = "PRAGMATA"
 DEFAULT_DESCRIPTION = "PRAGMATA local isolated session"  # identical to build_player_yaml
@@ -70,7 +74,8 @@ _WRITE_ORDER = ["progression_balancing", "accessibility", "scan_upgrades", "stam
 HIDDEN_FIXED = {"location_set": "default_enabled", "item_pool_mode": "proven_broad", "vanilla_rewards": "suppress",
                 "lunafilament_pickups": False}
 
-_NAME_RE = re.compile(r"[A-Za-z0-9_-]{1,16}\Z")
+_PLAIN_NAME_RE = re.compile(r"[A-Za-z][A-Za-z0-9_-]*\Z")
+_YAML_WORDS = frozenset(("y", "n", "yes", "no", "on", "off", "true", "false", "null", "nan", "inf"))
 
 
 class YamlError(ValueError):
@@ -82,12 +87,15 @@ def defaults() -> dict:
 
 
 def validate_name(name) -> list:
-    if not isinstance(name, str) or not _NAME_RE.match(name):
-        return [f"player name {name!r} must be 1-16 ASCII letters, digits, '-' or '_' "
-                "(no spaces, braces or placeholders)"]
-    if name.lower() == "archipelago":
-        return ['the name "Archipelago" is reserved by Archipelago']
-    return []
+    err = slot_name_error(name)
+    return [err] if err else []
+
+
+def _yaml_name(name: str) -> str:
+    """The name as a YAML scalar: plain for a simple word, else a double-quoted JSON string (valid YAML, UTF-8 kept)."""
+    if _PLAIN_NAME_RE.match(name) and name.lower() not in _YAML_WORDS:
+        return name
+    return json.dumps(name, ensure_ascii=False)
 
 
 def validate(values: dict, name: str | None = None) -> list:
@@ -131,7 +139,7 @@ def to_yaml(name: str, values: dict, description: str | None = None) -> str:
         raise YamlError("description must be a non-empty single line")
     if re.search(r"[:#'\"{}\[\],&*!|>%@`]", desc) or desc != desc.strip():
         desc = json.dumps(desc)  # JSON strings are valid YAML double-quoted scalars
-    out = f"name: {name}\ngame: {GAME}\ndescription: {desc}\n{GAME}:\n"
+    out = f"name: {_yaml_name(name)}\ngame: {GAME}\ndescription: {desc}\n{GAME}:\n"
     for key in _WRITE_ORDER:
         out += f"  {key}: {_scalar(merged[key])}\n"
     return out
@@ -139,9 +147,14 @@ def to_yaml(name: str, values: dict, description: str | None = None) -> str:
 
 def _strip_comment(line: str) -> str:
     quote = None
+    skip = False
     for i, ch in enumerate(line):
-        if quote:
-            if ch == quote:
+        if skip:
+            skip = False
+        elif quote:
+            if ch == "\\" and quote == '"':
+                skip = True
+            elif ch == quote:
                 quote = None
         elif ch in "'\"":
             quote = ch

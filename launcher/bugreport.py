@@ -14,6 +14,7 @@ import re
 import zipfile
 from pathlib import Path
 
+from bridge.slot_key import slot_key
 from launcher import paths as _paths
 from launcher.journal_dump import journal_text
 
@@ -167,9 +168,9 @@ def _journal_text(repo: Path, session_dir, home=None):
         seed, slot = sc.get("seed"), sc.get("slot")
         if not seed or not slot:
             return None, "session state has no seed/slot"
-        if re.search(r'[\\/]|\.\.', f"{seed}{slot}"):
+        if re.search(r'[\\/]|\.\.', str(seed)):
             return None, "unsafe seed/slot"
-        jp = _paths.sessions_root(repo, home) / f"{seed}-{slot}" / "journal.sqlite"
+        jp = _paths.sessions_root(repo, home) / f"{seed}-{slot_key(str(slot))}" / "journal.sqlite"
         if not jp.is_file():
             return None, "journal not found"
         return journal_text(jp), None

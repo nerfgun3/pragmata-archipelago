@@ -239,9 +239,9 @@
     try { Y.values = JSON.parse(localStorage.getItem('pragmata_yaml_values') || '{}'); Y.name = localStorage.getItem('pragmata_yaml_name') || ''; } catch (e) { Y.values = {}; }
     Y.values = Object.assign({}, sch.defaults, Y.values);
     const form = h('div', { class: 'card' }, h('h2', { text: 'Your options' }));
-    const nameIn = h('input', { id: 'y-name', type: 'text', maxlength: String(sch.name_max || 16), value: Y.name, autocomplete: 'off', spellcheck: 'false', 'aria-describedby': 'y-name-help' });
+    const nameIn = h('input', { id: 'y-name', type: 'text', value: Y.name, autocomplete: 'off', spellcheck: 'false', 'aria-describedby': 'y-name-help' });
     nameIn.addEventListener('input', () => { Y.name = nameIn.value; yamlChanged(); });
-    form.append(field('Player name', nameIn, '1-16 letters, digits, - or _. This is your slot name in the multiworld.', 'y-name'));
+    form.append(field('Player name', nameIn, 'Up to 16 characters. This is your slot name in the multiworld.', 'y-name'));
     sch.options.forEach((o) => form.append(optionField(o, Y.values, yamlChanged)));
     const pre = h('textarea', { id: 'y-preview', readonly: true, rows: '14', 'aria-label': 'YAML preview', spellcheck: 'false' });
     const msg = h('div', { class: 'err-text', id: 'y-err', role: 'alert' });
@@ -326,7 +326,7 @@
     const f = {
       label: h('input', { id: 'pf-label', type: 'text', autocomplete: 'off' }),
       address: h('input', { id: 'pf-address', type: 'text', placeholder: 'archipelago.gg:38281 or archipelago://Slot@host:port', autocomplete: 'off', spellcheck: 'false' }),
-      slot: h('input', { id: 'pf-slot', type: 'text', maxlength: '16', autocomplete: 'off' }),
+      slot: h('input', { id: 'pf-slot', type: 'text', autocomplete: 'off' }),
       seed: h('input', { id: 'pf-seed', type: 'text', autocomplete: 'off', spellcheck: 'false' }),
       password: h('input', { id: 'pf-password', type: 'password', autocomplete: 'new-password', spellcheck: 'false' })
     };
@@ -670,7 +670,7 @@
 
   async function doPlay() {
     if (PL.starting) return;
-    PL.err = null; PL.stopMsg = ''; PL.reportMsg = ''; PL.back = false;
+    PL.err = null; PL.stopMsg = ''; PL.reportMsg = ''; PL.back = false; PL.note = '';
     let a;
     try { a = parseAddress(E.address.value); } catch (e) { PL.err = { text: e.message }; renderPlayer(); return; }
     const slot = (E.slot.value.trim() || a.slot || '');
@@ -688,6 +688,7 @@
     }
     PL.starting = false;
     PL.err = d.ok === false ? d : null;
+    PL.note = (d.ok !== false && typeof d.note === 'string') ? d.note : '';  // e.g. an older seed was stored to make room
     renderPlayer();
     pollSession();
   }
@@ -908,6 +909,7 @@
       else if (PL.wasConnected) { detail = 'Not connected, reconnecting\u2026'; warm = true; }
       else detail = 'Connecting\u2026';
     }
+    if (!detail && PL.note && active && !isDone) detail = PL.note;
     E.detail.textContent = detail;
     E.detail.className = 'val' + (warm ? ' warm' : '');
     E.detail.hidden = !detail;
@@ -1038,9 +1040,9 @@
       } else if (typeof saved[k] === typeof sch.defaults[k]) OV.values[k] = saved[k];
     });
     if (!OV.name && E.slot && E.slot.value) OV.name = E.slot.value.trim();
-    OV.nameIn = h('input', { id: 'o-name', class: 'mono w-md', type: 'text', maxlength: String(sch.name_max || 16), pattern: '[A-Za-z0-9_\\-]{1,16}', spellcheck: 'false', value: OV.name });
+    OV.nameIn = h('input', { id: 'o-name', class: 'mono w-md', type: 'text', spellcheck: 'false', value: OV.name });
     OV.nameIn.addEventListener('input', () => { OV.name = OV.nameIn.value; optChanged(); });
-    const rows = { Player: [optRow('Player name', '1-' + (sch.name_max || 16) + ' letters, digits, - or _.', OV.nameIn, 'o-name')], Logic: [], World: [], More: [] };
+    const rows = { Player: [optRow('Player name', 'Up to ' + (sch.name_max || 16) + ' characters.', OV.nameIn, 'o-name')], Logic: [], World: [], More: [] };
     sch.options.forEach((o) => rows[groupOf(o.key)].push(optionRow(o)));
     GROUPS.forEach(([name]) => {
       if (!rows[name].length) return;
